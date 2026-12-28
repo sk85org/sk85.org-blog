@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>2026-12 on d.sk85.org</title><link>https://d.sk85.org/archives/2026-12/</link><description>Recent content in 2026-12 on d.sk85.org</description><generator>Hugo</generator><language>ja</language><lastBuildDate>Mon, 28 Dec 2026 05:14:21 +0900</lastBuildDate><atom:link href="https://d.sk85.org/archives/2026-12/index.xml" rel="self" type="application/rss+xml"/><item><title>2026-12-28[draft]</title><link>https://d.sk85.org/posts/2026/12/28/846776/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate><guid>https://d.sk85.org/posts/2026/12/28/846776/</guid><description>&lt;h2 id="午前"&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>2026-12 on d.sk85.org</title><link>https://d.sk85.org/archives/2026-12/</link><description>Recent content in 2026-12 on d.sk85.org</description><generator>Hugo</generator><language>ja</language><lastBuildDate>Mon, 28 Dec 2026 18:32:14 +0900</lastBuildDate><atom:link href="https://d.sk85.org/archives/2026-12/index.xml" rel="self" type="application/rss+xml"/><item><title>2026-12-28[draft]</title><link>https://d.sk85.org/posts/2026/12/28/846776/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate><guid>https://d.sk85.org/posts/2026/12/28/846776/</guid><description>&lt;h2 id="午前"&gt;
  午前
  &lt;a class="heading-anchor" href="#%e5%8d%88%e5%89%8d" aria-label="この見出しへのリンク"&gt;#&lt;/a&gt;
 &lt;/h2&gt;
@@ -64,6 +64,7 @@
 &lt;li&gt;azookeyからの移行を試してみる&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
+&lt;li&gt;&lt;a href="https://techracho.bpsinc.jp/hachi8833/2026_12_21/163056"&gt;かな漢字変換: ローカルAIベースのMozkeyのライブ変換とライブ補正が強力｜TechRacho by BPS株式会社&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://github.com/koyasi777/advanced-search-for-x-twitter"&gt;koyasi777/advanced-search-for-x-twitter: No need to memorize search commands anymore. Adds a feature-rich floating window to X.com (Twitter) that combines an easy-to-use advanced search UI, search history, saved searches, local tweet (post) bookmarks with tags, regex-based muting, and folder-based account and list management.&lt;/a&gt;
 &lt;ul&gt;
 &lt;li&gt;xの高度な検索を身近に&lt;/li&gt;
